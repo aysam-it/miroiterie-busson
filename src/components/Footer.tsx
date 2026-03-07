@@ -33,6 +33,7 @@ const Footer = () => (
             <Link to="/" className="hover:underline">Accueil</Link>
             <Link to="/urgence" className="hover:underline">Urgence Vitre Cassée</Link>
             <Link to="/contact" className="hover:underline">Contact</Link>
+            <Link to="/mentions-legales" className="hover:underline">Mentions légales</Link>
           </div>
         </div>
 
