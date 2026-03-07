@@ -65,6 +65,14 @@ const Index = () => {
         </div>
       </section>
 
+      {/* URGENCE BANNER */}
+      <a
+        href="tel:0238610484"
+        className="block py-3 bg-secondary text-secondary-foreground text-center font-semibold text-sm sm:text-base hover:bg-secondary/90 transition-colors"
+      >
+        🚨 Vitre cassée ? Appelez le 02.38.61.04.84 — 7j/7
+      </a>
+
       {/* TRUST BADGES */}
       <section className="py-8 bg-card border-b border-border">
         <div className="container mx-auto px-4">
@@ -86,7 +94,7 @@ const Index = () => {
           <p className="text-muted-foreground text-center mb-12 max-w-xl mx-auto">
             Un savoir-faire complet au service de vos projets de vitrerie et miroiterie.
           </p>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
             {services.map((s) => (
               <div key={s.title} className="group p-6 rounded-xl bg-card shadow-glass hover:shadow-lg transition-all duration-300 hover:-translate-y-1 border border-border/50">
                 <div className="w-12 h-12 rounded-lg bg-accent flex items-center justify-center mb-4 group-hover:bg-primary/10 transition-colors">
