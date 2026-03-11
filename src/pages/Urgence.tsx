@@ -83,45 +83,12 @@ const Urgence = () => {
         </div>
       </section>
 
-      {/* SITUATIONS */}
-      <section className="py-20 bg-muted">
+      {/* DEMO STOP */}
+      <section className="py-20 bg-muted text-center">
         <div className="container mx-auto px-4">
-          <h2 className="font-display text-3xl lg:text-4xl font-bold text-center mb-12">
-            Nous intervenons pour
-          </h2>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 max-w-4xl mx-auto">
-            {[
-              "Vitre cassée suite à effraction",
-              "Bris de glace accidentel",
-              "Vitrage fissuré ou fêlé",
-              "Porte vitrée brisée",
-              "Vitrine de magasin endommagée",
-              "Double vitrage défaillant",
-            ].map((item) => (
-              <div key={item} className="flex items-center gap-3 bg-card rounded-lg p-4 border border-border/50">
-                <CheckCircle className="h-5 w-5 text-trust shrink-0" />
-                <span className="text-sm font-medium">{item}</span>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* CTA FINAL */}
-      <section className="py-16 bg-urgent/5 text-center">
-        <div className="container mx-auto px-4">
-          <h2 className="font-display text-2xl lg:text-3xl font-bold mb-4">
-            N'attendez plus, appelez-nous !
-          </h2>
-          <p className="text-muted-foreground mb-8 max-w-lg mx-auto">
-            Notre équipe est prête à intervenir. Devis gratuit, prise en charge assurance, intervention rapide.
+          <p className="text-muted-foreground italic text-lg">
+            ✋ Contenu volontairement tronqué — site démo
           </p>
-          <Button variant="urgent" size="xl" asChild>
-            <a href="tel:0238610484" className="flex items-center gap-2">
-              <Phone className="h-5 w-5" />
-              02.38.61.04.84
-            </a>
-          </Button>
         </div>
       </section>
     </main>

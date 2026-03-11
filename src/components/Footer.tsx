@@ -51,6 +51,9 @@ const Footer = () => (
       <div className="border-t border-navy-foreground/10 pt-6 text-center text-xs opacity-50">
         © 2026 Miroiterie BUSSON · Tous droits réservés
       </div>
+      <p className="text-center text-[11px] opacity-30 mt-3 italic">
+        Site démo — © 2026 Lovable — Non finalisé
+      </p>
     </div>
   </footer>
 );
