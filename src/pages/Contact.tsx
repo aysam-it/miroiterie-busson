@@ -7,7 +7,7 @@ const Contact = () => {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    setSubmitted(true);
+    alert("Démo — formulaire non actif");
   };
 
   return (
