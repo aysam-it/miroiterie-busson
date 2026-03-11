@@ -28,12 +28,10 @@ const trustBadges = [
 
 const reviews = [
   { name: "Jean-Pierre M.", city: "Orléans", text: "Intervention le samedi matin pour une vitre cassée. Rapide, soigné, prix correct. Je recommande !" },
-  { name: "Sophie L.", city: "Saint-Jean-de-Braye", text: "Fenêtres aluminium posées parfaitement. Équipe sérieuse, chantier propre." },
-  { name: "Marc D.", city: "Loiret", text: "Agencement vitrine de mon magasin nickel. La certification RGE a fait la différence." },
 ];
 
-const gallery = [galleryRepair, galleryWindows, galleryVerriere, galleryMirror, galleryStorefront, galleryVitrage];
-const galleryTitles = ["Remplacement de vitre", "Pose de fenêtres", "Verrière d'atelier", "Miroir sur mesure", "Vitrine commerciale", "Vitrage isolant"];
+const gallery = [galleryRepair, galleryWindows, galleryVerriere, galleryMirror];
+const galleryTitles = ["Remplacement de vitre", "Pose de fenêtres", "Verrière d'atelier", "Miroir sur mesure"];
 
 const cities = ["Orléans", "Saint-Jean-de-Braye", "Fleury-les-Aubrais", "Olivet", "Saran", "Saint-Jean-le-Blanc", "Chécy", "Malesherbes", "Loiret (45)"];
 

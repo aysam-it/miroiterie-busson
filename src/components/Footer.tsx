@@ -1,10 +1,9 @@
-import { Link } from "react-router-dom";
 import { Phone, Mail, MapPin, Clock } from "lucide-react";
 
 const Footer = () => (
   <footer className="section-navy py-12">
     <div className="container mx-auto px-4 lg:px-8">
-      <div className="grid md:grid-cols-3 gap-10 mb-10">
+      <div className="grid md:grid-cols-2 gap-10 mb-10">
         {/* Company */}
         <div>
           <h3 className="font-display text-xl font-bold mb-4">Miroiterie BUSSON</h3>
@@ -26,17 +25,6 @@ const Footer = () => (
           </div>
         </div>
 
-        {/* Links */}
-        <div>
-          <h3 className="font-display text-xl font-bold mb-4">Navigation</h3>
-          <div className="flex flex-col gap-2 text-sm opacity-80">
-            <Link to="/" className="hover:underline">Accueil</Link>
-            <Link to="/urgence" className="hover:underline">Urgence Vitre Cassée</Link>
-            <Link to="/contact" className="hover:underline">Contact</Link>
-            <Link to="/mentions-legales" className="hover:underline">Mentions légales</Link>
-          </div>
-        </div>
-
         {/* Hours */}
         <div>
           <h3 className="font-display text-xl font-bold mb-4">Horaires</h3>
@@ -49,11 +37,8 @@ const Footer = () => (
       </div>
 
       <div className="border-t border-navy-foreground/10 pt-6 text-center text-xs opacity-50">
-        © 2026 Miroiterie BUSSON · Tous droits réservés
+        Site démo — © 2026 — SEQASO
       </div>
-      <p className="text-center text-[11px] opacity-30 mt-3 italic">
-        Site démo — © 2026 Lovable — Non finalisé
-      </p>
     </div>
   </footer>
 );
